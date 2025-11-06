@@ -1,0 +1,102 @@
+{
+  "dataItemKey": "id",
+  "height": "670px",
+  "autoProcessData": true,
+  "sortable": true,
+  "groupable": true,
+  "pageable": { "pageSizes": true },
+  "selectable": true,
+  "defaultGroup": [{ "field": "job_title" }],
+  "defaultTake": 10,
+  "defaultSkip": 0,
+  "toolbar": {
+    "searchBox": { "width": 210 },
+    "buttons": [
+      { "text": "Export to Excel", "action": "exportExcel" },
+      { "text": "Export to PDF", "action": "exportPDF" }
+    ]
+  },
+  "columns": [
+    {
+      "field": "selected",
+      "width": 50,
+      "columnType": "checkbox",
+      "filterable": false,
+      "groupable": false
+    },
+    {
+      "title": "Employee",
+      "groupable": false,
+      "sortable": false,
+      "children": [
+        {
+          "field": "full_name",
+          "title": "Contact Name",
+          "width": "250px",
+          "columnMenu": "ColumnMenu",
+          "cell": "PersonCell"
+        },
+        {
+          "field": "job_title",
+          "title": "Job Title",
+          "width": "220px",
+          "columnMenu": "ColumnMenu"
+        },
+        {
+          "field": "country",
+          "title": "Country",
+          "width": "120px",
+          "columnMenu": "ColumnMenu",
+          "cell": "CountryCell"
+        }
+      ]
+    },
+    {
+      "title": "Performance",
+      "groupable": false,
+      "sortable": false,
+      "children": [
+        {
+          "field": "target",
+          "title": "Engagement",
+          "width": "250px",
+          "columnMenu": "ColumnMenu",
+          "cell": "ProgressCell"
+        },
+        {
+          "field": "budget",
+          "title": "Budget",
+          "width": "150px",
+          "columnMenu": "ColumnMenu",
+          "cell": "BudgetCell"
+        },
+        {
+          "field": "rating",
+          "title": "Rating",
+          "width": "230px",
+          "columnMenu": "ColumnMenu",
+          "cell": "RatingCell"
+        }
+      ]
+    },
+    {
+      "title": "Contacts",
+      "groupable": false,
+      "sortable": false,
+      "children": [
+        {
+          "field": "phone",
+          "title": "Phone",
+          "width": "230px",
+          "columnMenu": "ColumnMenu"
+        },
+        {
+          "field": "address",
+          "title": "Address",
+          "width": "230px",
+          "columnMenu": "ColumnMenu"
+        }
+      ]
+    }
+  ]
+}
